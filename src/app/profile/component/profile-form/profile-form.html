@@ -39,7 +39,7 @@
           <button type="button" [disabled]="$count === 1" (click)="removeFriend($index)">X</button>
         </div>
         <div>
-          {{ form.friends().metadata(friendUcNameKey)!() }}
+          {{ friend().metadata(friendUcNameKey)!() }}
         </div>
       }
     </div>
