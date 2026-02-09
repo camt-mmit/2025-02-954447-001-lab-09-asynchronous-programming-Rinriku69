@@ -1,0 +1,84 @@
+.form-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.numbers-legend {
+  display: flex;
+  gap: 20px;
+
+  & button {
+    background-color: #cfd1d0;
+  }
+  & .remove:not(:disabled) {
+    background-color: #d11e1e;
+    color: white;
+    &:hover {
+      box-shadow: 3px 2px #d11e1e;
+    }
+  }
+
+  & button:active {
+    scale: 80%;
+  }
+}
+
+.numbers {
+  & input {
+    margin-top: 5px;
+    height: 25px;
+  }
+  & button {
+    height: 25px;
+    border: 1px dotted black;
+    margin-left: 2px;
+  }
+
+  & button:not(:disabled) {
+    background-color: #d11e1e;
+    color: white;
+  }
+  & button:active {
+    scale: 50%;
+  }
+  & button:hover:not(:disabled) {
+    box-shadow: 3px 2px #d11e1e;
+  }
+}
+
+.input-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.total {
+  font-size: large;
+  font-family: Arial, Helvetica, sans-serif, Times, serif;
+}
+
+.section-number {
+  font-size: large;
+  font-family:
+    Verdana, Geneva, Tahoma, sans-serif, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.add-section {
+  font-size: 20px;
+  border: 2px solid #4444;
+  border-radius: 5px;
+  &:active {
+    scale: 85%;
+  }
+}
+
+#add-input {
+  background-color: rgb(117, 221, 96);
+}
+
+.main-form {
+  background-color: #cfd1d0;
+}
